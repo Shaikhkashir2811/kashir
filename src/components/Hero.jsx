@@ -131,12 +131,12 @@ const projectsData = [
     github: "https://github.com/Shaikhkashir2811",
     details: "A dynamic online auction platform built with modern web technologies. It allows users to list items, place bids in real time, and track ongoing auctions through an intuitive and responsive interface. The system includes user authentication, product listing management, bidding history tracking, and an admin dashboard for overseeing auctions and users. Optimized for performance and scalability, the platform ensures a seamless experience for both buyers and sellers.",
     gallery: [
-        "/bid1.png",
-        "/bid2.png",
-        "/bid3.png",
-        "/bid4.png",
-        "/bid5.png",
-        "/bid6.png",
+      "/bid1.png",
+      "/bid2.png",
+      "/bid3.png",
+      "/bid4.png",
+      "/bid5.png",
+      "/bid6.png",
     ]
   },
   {
@@ -151,14 +151,14 @@ const projectsData = [
     github: "https://github.com/Shaikhkashir2811",
     details: "A robust desktop application designed to streamline laundry business operations across multiple outlets. Built with Electron for cross-platform compatibility, the app handles the full order lifecycle — from pickup scheduling and item tagging to washing, ironing, quality checks, and delivery.",
     gallery: [
-        "/Laundry1.png",
-        "/Laundry2.png",
-        "/Laundry3.png",
-        "/Laundry4.png",
-        "/Laundry5.png",
-        "/Laundry6.png",
-        "/Laundry7.png",
-        
+      "/Laundry1.png",
+      "/Laundry2.png",
+      "/Laundry3.png",
+      "/Laundry4.png",
+      "/Laundry5.png",
+      "/Laundry6.png",
+      "/Laundry7.png",
+
     ]
   },
   {
@@ -169,18 +169,18 @@ const projectsData = [
     duration: "1.5 months",
     description: "Crypto Sentiment Analyzer using yfinance",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgu5lNPNBJNQz7i97hSQtFq8E6UXUAg7_l_g&s",
-    technologies: ["Html","CSS","JavaScript","Ajax","Django"],
+    technologies: ["Html", "CSS", "JavaScript", "Ajax", "Django"],
     github: "https://github.com/Shaikhkashir2811",
     details: "A powerful web application built to analyze and visualize real-time cryptocurrency sentiment from news and social media sources. Developed with Electron for cross-platform support, it leverages natural language processing (NLP) to gauge market mood — categorizing sentiments as positive, negative, or neutral. The app features interactive dashboards, live crypto trend tracking, and historical sentiment comparison to help traders make data-driven investment decisions.",
     gallery: [
-        "crp1 (1).jpeg",
-        "crp1 (2).jpeg",
-        "crp1 (3).jpeg",
-        "crp1 (4).jpeg",
-        "crp1 (5).jpeg",
-        "crp1 (6).jpeg",
-        "crp1 (7).jpeg",
-        
+      "crp1 (1).jpeg",
+      "crp1 (2).jpeg",
+      "crp1 (3).jpeg",
+      "crp1 (4).jpeg",
+      "crp1 (5).jpeg",
+      "crp1 (6).jpeg",
+      "crp1 (7).jpeg",
+
     ]
   },
   {
@@ -191,15 +191,15 @@ const projectsData = [
     duration: "2 weeks",
     description: "Using Gsap and react.",
     image: "/moc1.png",
-    technologies: ["Html","CSS","React","Gsap"],
+    technologies: ["Html", "CSS", "React", "Gsap"],
     github: "https://github.com/Shaikhkashir2811",
     details: "A refreshing and interactive Mojito Drinks landing page built with React and GSAP. Smooth animations and vibrant visuals bring the brand to life, enhancing user engagement. Designed with a modern layout, it delivers a seamless, visually appealing browsing experience across all devices.",
     gallery: [
-        "moc1.png",
-        "moc2.png",
-        "moc4.png",
-        "moc5.png",
-        
+      "moc1.png",
+      "moc2.png",
+      "moc4.png",
+      "moc5.png",
+
     ]
   },
 ];
@@ -209,8 +209,8 @@ function ProjectCard({ project, onClick }) {
   return (
     <div className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
       <div className="relative h-48 overflow-hidden">
-        <img 
-          src={project.image} 
+        <img
+          src={project.image}
           alt={project.title}
           className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
         />
@@ -218,19 +218,19 @@ function ProjectCard({ project, onClick }) {
           {project.type}
         </div>
       </div>
-      
+
       <div className="p-6">
         <div className="flex justify-between items-start mb-3">
           <span className="text-sm font-semibold text-teal-500">{project.type}</span>
           <span className="text-sm text-gray-500">Duration: {project.duration}</span>
         </div>
-        
+
         <h3 className="text-xl font-bold text-gray-900 mb-2">{project.title}</h3>
         <p className="text-gray-600 text-sm mb-4 line-clamp-2">{project.description}</p>
-        
+
         <div className="flex flex-wrap gap-2 mb-4">
           {project.technologies.slice(0, 3).map((tech, index) => (
-            <span 
+            <span
               key={index}
               className="px-3 py-1 bg-sky-50 text-sky-600 rounded-full text-xs font-medium"
             >
@@ -243,7 +243,7 @@ function ProjectCard({ project, onClick }) {
             </span>
           )}
         </div>
-        
+
         <div className="flex gap-3">
           <button
             onClick={() => onClick(project)}
@@ -295,11 +295,11 @@ function ProjectModal({ project, isOpen, onClose }) {
   return (
     <>
       {/* Modal Overlay */}
-      <div 
+      <div
         className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4"
         onClick={onClose}
       >
-        <div 
+        <div
           className="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden shadow-2xl"
           onClick={(e) => e.stopPropagation()}
         >
@@ -343,21 +343,19 @@ function ProjectModal({ project, isOpen, onClose }) {
               <div className="flex gap-4 border-b border-gray-200 mb-6">
                 <button
                   onClick={() => setActiveTab('details')}
-                  className={`pb-3 px-4 font-semibold transition-all duration-300 ${
-                    activeTab === 'details'
+                  className={`pb-3 px-4 font-semibold transition-all duration-300 ${activeTab === 'details'
                       ? 'text-teal-500 border-b-2 border-teal-500'
                       : 'text-gray-600 hover:text-gray-900'
-                  }`}
+                    }`}
                 >
                   Details
                 </button>
                 <button
                   onClick={() => setActiveTab('gallery')}
-                  className={`pb-3 px-4 font-semibold transition-all duration-300 ${
-                    activeTab === 'gallery'
+                  className={`pb-3 px-4 font-semibold transition-all duration-300 ${activeTab === 'gallery'
                       ? 'text-teal-500 border-b-2 border-teal-500'
                       : 'text-gray-600 hover:text-gray-900'
-                  }`}
+                    }`}
                 >
                   Gallery
                 </button>
@@ -375,7 +373,7 @@ function ProjectModal({ project, isOpen, onClose }) {
                     <h3 className="text-lg font-bold text-gray-900 mb-3">Technologies Used</h3>
                     <div className="flex flex-wrap gap-3">
                       {project.technologies.map((tech, index) => (
-                        <span 
+                        <span
                           key={index}
                           className="px-4 py-2 bg-gradient-to-r from-sky-50 to-teal-50 border border-sky-200 text-sky-700 rounded-lg text-sm font-medium"
                         >
@@ -417,7 +415,7 @@ function ProjectModal({ project, isOpen, onClose }) {
 
       {/* Full-Screen Gallery Modal */}
       {isGalleryOpen && (
-        <div 
+        <div
           className="fixed inset-0 bg-black z-[60] flex items-center justify-center"
           onClick={() => setIsGalleryOpen(false)}
         >
@@ -470,8 +468,8 @@ function ProjectsSection() {
   const [selectedProject, setSelectedProject] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
-  const filteredProjects = activeFilter === 'all' 
-    ? projectsData 
+  const filteredProjects = activeFilter === 'all'
+    ? projectsData
     : projectsData.filter(project => project.category === activeFilter);
 
   const openModal = (project) => {
@@ -499,31 +497,28 @@ function ProjectsSection() {
         <div className="flex justify-center gap-4 mb-12">
           <button
             onClick={() => setActiveFilter('all')}
-            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${
-              activeFilter === 'all'
+            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${activeFilter === 'all'
                 ? 'bg-gradient-to-r from-sky-500 to-teal-500 text-white shadow-lg'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-            }`}
+              }`}
           >
             All Projects
           </button>
           <button
             onClick={() => setActiveFilter('web')}
-            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${
-              activeFilter === 'web'
+            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${activeFilter === 'web'
                 ? 'bg-gradient-to-r from-sky-500 to-teal-500 text-white shadow-lg'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-            }`}
+              }`}
           >
             Web
           </button>
           <button
             onClick={() => setActiveFilter('desktop')}
-            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${
-              activeFilter === 'desktop'
+            className={`px-6 py-3 rounded-lg font-semibold transition-all duration-300 ${activeFilter === 'desktop'
                 ? 'bg-gradient-to-r from-sky-500 to-teal-500 text-white shadow-lg'
                 : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
-            }`}
+              }`}
           >
             Desktop
           </button>
@@ -532,9 +527,9 @@ function ProjectsSection() {
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
-            <ProjectCard 
-              key={project.id} 
-              project={project} 
+            <ProjectCard
+              key={project.id}
+              project={project}
               onClick={openModal}
             />
           ))}
@@ -548,9 +543,9 @@ function ProjectsSection() {
       </div>
 
       {/* Project Modal */}
-      <ProjectModal 
-        project={selectedProject} 
-        isOpen={isModalOpen} 
+      <ProjectModal
+        project={selectedProject}
+        isOpen={isModalOpen}
         onClose={closeModal}
       />
     </section>
@@ -626,11 +621,10 @@ export default function PortfolioHero() {
                 <button
                   key={item.name}
                   onClick={() => scrollToSection(item.href)}
-                  className={`font-medium transition-all duration-300 ${
-                    activeSection === item.href.substring(1)
+                  className={`font-medium transition-all duration-300 ${activeSection === item.href.substring(1)
                       ? 'text-teal-500 border-b-2 border-teal-500'
                       : 'text-gray-700 hover:text-teal-500'
-                  }`}
+                    }`}
                 >
                   {item.name}
                 </button>
@@ -651,20 +645,18 @@ export default function PortfolioHero() {
 
         {/* Mobile Navigation */}
         <div
-          className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${
-            isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-          }`}
+          className={`md:hidden overflow-hidden transition-all duration-300 ease-in-out ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+            }`}
         >
           <div className="px-4 pt-2 pb-4 space-y-2 bg-white border-t border-gray-100">
             {navItems.map((item) => (
               <button
                 key={item.name}
                 onClick={() => scrollToSection(item.href)}
-                className={`block w-full text-left px-3 py-2 rounded-md transition-all duration-200 ${
-                  activeSection === item.href.substring(1)
+                className={`block w-full text-left px-3 py-2 rounded-md transition-all duration-200 ${activeSection === item.href.substring(1)
                     ? 'bg-teal-50 text-teal-500 font-semibold'
                     : 'text-gray-700 hover:bg-sky-50 hover:text-teal-500'
-                }`}
+                  }`}
               >
                 {item.name}
               </button>
@@ -692,44 +684,44 @@ export default function PortfolioHero() {
               </div>
 
               <p className="text-gray-600 text-lg leading-relaxed">
-                Frontend perfectionist, backend problem solver, and Python enthusiast focused on creating 
+                Frontend perfectionist, backend problem solver, and Python enthusiast focused on creating
                 performance-driven digital experiences.
               </p>
 
-             <div className="flex gap-4 pt-4 flex-wrap">
-            {/* View Projects Button */}
-            <button 
-                onClick={() => scrollToSection('#projects')}
-                className="px-8 py-3 bg-gradient-to-r from-sky-700 to-sky-400 text-white rounded-lg font-semibold 
+              <div className="flex gap-4 pt-4 flex-wrap">
+                {/* View Projects Button */}
+                <button
+                  onClick={() => scrollToSection('#projects')}
+                  className="px-8 py-3 bg-gradient-to-r from-sky-700 to-sky-400 text-white rounded-lg font-semibold 
                         hover:from-sky-600 hover:to-sky-300 hover:shadow-lg hover:scale-105 
                         transition-all duration-300 w-48 text-center"
-            >
-                View Projects
-            </button>
+                >
+                  View Projects
+                </button>
 
                 {/* Contact Me Button */}
-            <button 
-                onClick={() => scrollToSection('#contact')}
-                className="px-8 py-3 border-2 border-sky-500 text-sky-700 rounded-lg font-semibold 
+                <button
+                  onClick={() => scrollToSection('#contact')}
+                  className="px-8 py-3 border-2 border-sky-500 text-sky-700 rounded-lg font-semibold 
                         hover:bg-sky-500 hover:text-white hover:shadow-lg hover:scale-105 
                         transition-all duration-300 w-48 text-center"
-            >
-                Contact Me
-            </button>
-            {/* View Resume Button */}
-            <a 
-                href="/Shaikh_Kashir_Resume.pdf"
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="px-8 py-3 bg-gradient-to-r from-sky-500 to-teal-400 text-white rounded-lg font-semibold 
+                >
+                  Contact Me
+                </button>
+                {/* View Resume Button */}
+                <a
+                  href="/CV_SHAIKH_KASHIR_LJIET.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-8 py-3 bg-gradient-to-r from-sky-500 to-teal-400 text-white rounded-lg font-semibold 
                         hover:from-sky-400 hover:to-teal-300 hover:shadow-lg hover:scale-105 
                         transition-all duration-300 w-48 text-center"
-            >
-                View Resume
-            </a>
+                >
+                  View Resume
+                </a>
 
-            
-            </div>
+
+              </div>
 
 
 
@@ -767,7 +759,7 @@ export default function PortfolioHero() {
                 <div className="absolute inset-0 bg-gradient-to-br from-sky-200 to-teal-200 rounded-full opacity-20 animate-pulse"></div>
                 <div className="absolute inset-8 bg-gradient-to-br from-sky-300 to-teal-300 rounded-full opacity-30"></div>
                 <div className="absolute inset-16 bg-gradient-to-br from-sky-400 to-teal-400 rounded-full opacity-40"></div>
-                
+
                 {/* Center content */}
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="text-center space-y-4">
@@ -910,7 +902,7 @@ export default function PortfolioHero() {
 
       {/* Projects Section */}
       <ProjectsSection />
-      <TestimonialsSection/>
+      <TestimonialsSection />
       <ContactSection />
     </div>
   );
