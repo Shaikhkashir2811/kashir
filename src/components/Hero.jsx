@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Github, Linkedin, Mail, Code, Palette, Zap, Award, ExternalLink, ChevronLeft, ChevronRight, XIcon } from 'lucide-react';
 
-
+   
 const testimonialsData = [
   {
     id: 1,
@@ -200,6 +200,27 @@ const projectsData = [
       "moc4.png",
       "moc5.png",
 
+    ]
+  },
+  {
+    id: 5,
+    title: "Doctors Appointment Booking System",
+    category: "web",
+    type: "Web Application",
+    duration: "2 weeks",
+    description: "Doctors Appointment Booking System using MERN Stack.",
+    image: "/d1.png",
+    technologies: ["Mern Stack"],
+    github: "https://github.com/Shaikhkashir2811/CityHospital",
+    details: "A comprehensive doctors' appointment booking system built with the MERN stack. It provides a seamless, visually appealing browsing experience across all devices.",
+    gallery: [
+        "d1.png",
+        "d2.png",
+        "d3.png",
+        "d4.png",
+        "d5.png",
+        "d6.png",
+        
     ]
   },
 ];
